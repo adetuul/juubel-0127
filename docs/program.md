@@ -1,0 +1,5 @@
+# Tegevuskava
+
+- Tutvustusring
+- Viktoriin sünnipäevalapse kohta
+- Tordi lõikamine
