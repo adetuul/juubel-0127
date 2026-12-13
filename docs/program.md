@@ -3,3 +3,4 @@
 - Tutvustusring
 - Viktoriin sünnipäevalapse kohta
 - Tordi lõikamine
+- Ühispildistamine
