@@ -14,3 +14,5 @@ koostada tegevuskava ning jälgida korraldustoiminguid.
 - [Ürituse info](docs/event.md)
 - [Tegevuskava](docs/program.md)
 - [Korraldustoimingud](docs/checklist.md)
+
+Infopakett on mõeldud sünnipäevalapse perekonnale ja sõpradele.
