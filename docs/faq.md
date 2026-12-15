@@ -1,6 +1,6 @@
 # Korduma kippuvad küsimused
 
-## Mida peaksin selga panema?
+## Kas üritusel on kindel riietumisstiil?
 
 Kindlat riietumisstiili ei ole. Soovitame mugavat ja pidulikku riietust.
 
