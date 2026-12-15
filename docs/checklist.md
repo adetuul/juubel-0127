@@ -5,3 +5,4 @@
 - [ ] Saata kutsed
 - [ ] Valmistada ette viktoriin
 - [ ] Tellida sünnipäevatort
+- [ ] Korraldada külaliste transport
