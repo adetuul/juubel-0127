@@ -5,7 +5,7 @@ Sihtrühm: perekond ja sõbrad
 
 Infopakett sisaldab ürituse korraldamiseks ja osalemiseks vajalikku infot.
 
-Osalejate piir: 20
+Osalejate piir: 28
 
 ## Dokumendid
 
